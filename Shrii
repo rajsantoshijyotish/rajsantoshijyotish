@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Raj Santoshi Jyotish</title>
+<style>
+body{
+font-family: Arial;
+background:black;
+color:white;
+text-align:center;
+padding:40px;
+}
+
+h1{
+color:gold;
+}
+
+.services{
+margin-top:30px;
+}
+
+button{
+background:gold;
+padding:10px 20px;
+border:none;
+font-size:16px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>🔮 Raj Santoshi Jyotish</h1>
+
+<p>Love Marriage | Job Problem | Business Growth | Lost Love Back Remedies</p>
+
+<div class="services">
+<h2>Our Services</h2>
+
+<p>Love Marriage Problem</p>
+<p>Lost Love Back</p>
+<p>Business Growth</p>
+<p>Education Problem</p>
+
+</div>
+
+<button>Contact on DM</button>
+
+</body>
+</html>
